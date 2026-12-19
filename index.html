@@ -84,6 +84,16 @@
       background: #3fb950;
       box-shadow: 0 0 8px #3fb950;
     }
+    .contact {
+      margin-top: 24px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .contact a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .contact a:hover { text-decoration: underline; }
     footer {
       margin-top: 32px;
       font-size: 12px;
@@ -99,6 +109,7 @@
     <div class="domain">https://tengshou.cn</div>
     <p class="desc">欢迎来到 tengshou.cn。<br />站点正在建设中，敬请期待。</p>
     <div class="status"><span class="dot"></span> 服务正常 · GitHub Pages 托管</div>
+    <p class="contact">联系方式：<a href="mailto:junova@qq.com">junova@qq.com</a></p>
     <footer>© <span id="year"></span> tengshou.cn · Powered by GitHub Pages</footer>
   </main>
   <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
