@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>tengshou.cn</title>
+  <meta name="description" content="tengshou.cn — 官方站点" />
+  <link rel="canonical" href="https://tengshou.cn/" />
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --card: #121821;
+      --text: #e6edf3;
+      --muted: #8b98a5;
+      --accent: #4ea1ff;
+      --border: #232c38;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: radial-gradient(1200px 600px at 50% -10%, #16283f 0%, var(--bg) 55%);
+      color: var(--text);
+      padding: 24px;
+    }
+    .card {
+      width: 100%;
+      max-width: 560px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 48px 40px;
+      text-align: center;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+    }
+    .logo {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 24px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, var(--accent), #7c5cff);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 28px;
+      font-weight: 700;
+      color: #fff;
+    }
+    h1 {
+      font-size: 32px;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+    }
+    h1 span { color: var(--accent); }
+    .domain {
+      font-family: "SF Mono", Consolas, monospace;
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+    p.desc {
+      color: var(--muted);
+      line-height: 1.7;
+      font-size: 15px;
+      margin-bottom: 32px;
+    }
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 14px;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #3fb950;
+      box-shadow: 0 0 8px #3fb950;
+    }
+    footer {
+      margin-top: 32px;
+      font-size: 12px;
+      color: var(--muted);
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="logo">T</div>
+    <h1>teng<span>shou</span></h1>
+    <div class="domain">https://tengshou.cn</div>
+    <p class="desc">欢迎来到 tengshou.cn。<br />站点正在建设中，敬请期待。</p>
+    <div class="status"><span class="dot"></span> 服务正常 · GitHub Pages 托管</div>
+    <footer>© <span id="year"></span> tengshou.cn · Powered by GitHub Pages</footer>
+  </main>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
